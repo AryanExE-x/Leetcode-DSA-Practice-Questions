@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0041-first-missing-positive) |
 | [0138-copy-list-with-random-pointer](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0141-linked-list-cycle) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0257-binary-tree-paths) |
@@ -318,4 +320,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
