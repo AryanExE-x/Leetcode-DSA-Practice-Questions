@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1539-kth-missing-positive-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0189-rotate-array) |
 | [0441-arranging-coins](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0441-arranging-coins) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Linked List
 |  |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0242-valid-anagram) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Two Pointers
@@ -118,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Recursion
 |  |
@@ -329,4 +333,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Number Theory
+|  |
+| ------- |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2183-count-array-pairs-divisible-by-k) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2183-count-array-pairs-divisible-by-k) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2183-count-array-pairs-divisible-by-k) |
 <!---LeetCode Topics End-->
