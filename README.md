@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0231-power-of-two) |
 | [0441-arranging-coins](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0441-arranging-coins) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2183-count-array-pairs-divisible-by-k) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0234-palindrome-linked-list) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2487-remove-nodes-from-linked-list) |
@@ -359,4 +361,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
