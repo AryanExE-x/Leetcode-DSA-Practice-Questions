@@ -332,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0191-number-of-1-bits](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0191-number-of-1-bits) |
 ## Sliding Window
 |  |
 | ------- |
@@ -361,5 +362,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
