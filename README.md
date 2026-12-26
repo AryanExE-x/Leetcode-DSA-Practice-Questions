@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0682-baseball-game) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0861-score-after-flipping-matrix](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0861-score-after-flipping-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1539-kth-missing-positive-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0059-spiral-matrix-ii) |
 | [0085-maximal-rectangle](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0085-maximal-rectangle) |
+| [0861-score-after-flipping-matrix](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0861-score-after-flipping-matrix) |
 ## Simulation
 |  |
 | ------- |
@@ -370,4 +372,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0342-power-of-four) |
+| [0861-score-after-flipping-matrix](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0861-score-after-flipping-matrix) |
+## Greedy
+|  |
+| ------- |
+| [0861-score-after-flipping-matrix](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0861-score-after-flipping-matrix) |
 <!---LeetCode Topics End-->
