@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0189-rotate-array) |
+| [0260-single-number-iii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0260-single-number-iii) |
 | [0503-next-greater-element-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0682-baseball-game) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0231-power-of-two) |
+| [0260-single-number-iii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0260-single-number-iii) |
 | [0342-power-of-four](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0342-power-of-four) |
 | [0861-score-after-flipping-matrix](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0861-score-after-flipping-matrix) |
 ## Greedy
