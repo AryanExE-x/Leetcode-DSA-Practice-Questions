@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0041-first-missing-positive) |
 | [0054-spiral-matrix](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0059-spiral-matrix-ii) |
+| [0078-subsets](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0085-maximal-rectangle) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0257-binary-tree-paths) |
 ## Sorting
 |  |
@@ -361,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0231-power-of-two) |
