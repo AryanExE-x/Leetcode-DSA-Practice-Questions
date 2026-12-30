@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0085-maximal-rectangle](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0085-maximal-rectangle) |
 | [0119-pascals-triangle-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0119-pascals-triangle-ii) |
+| [0509-fibonacci-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0509-fibonacci-number) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 ## Binary Search
 |  |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0342-power-of-four) |
 | [0441-arranging-coins](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0441-arranging-coins) |
+| [0509-fibonacci-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0509-fibonacci-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0234-palindrome-linked-list) |
 | [0342-power-of-four](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0342-power-of-four) |
+| [0509-fibonacci-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0509-fibonacci-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/2487-remove-nodes-from-linked-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -401,4 +404,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0861-score-after-flipping-matrix](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0861-score-after-flipping-matrix) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
