@@ -5,5 +5,5 @@ WHERE num IN(
     SELECT num 
     FROM MyNumbers
     GROUP BY num
-    HAVING count(*)=1
+    HAVING count(num)=1
 );
