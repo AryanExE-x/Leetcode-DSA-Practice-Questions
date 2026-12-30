@@ -9,7 +9,7 @@ class Solution {
     }
 
     public int fib(int n) {
-        dp = new int[n+1]; //from index 0 to n
+        dp = new int[n+1]; //from index 0 to n eg. (fibo(6)-> dp[6])
         return nthfibo(n);
     }
 }
