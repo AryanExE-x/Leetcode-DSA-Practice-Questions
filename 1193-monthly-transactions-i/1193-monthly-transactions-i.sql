@@ -1,6 +1,6 @@
 # Write your MySQL query statement below
 select
-    LEFT(trans_date,7) month,
+    LEFT(trans_date,7) as month,
     country,
     COUNT(id) as trans_count,
     SUM(state = 'approved') as approved_count,
