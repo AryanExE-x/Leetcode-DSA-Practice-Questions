@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0260-single-number-iii) |
 | [0503-next-greater-element-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0682-baseball-game) |
+| [0746-min-cost-climbing-stairs](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0861-score-after-flipping-matrix](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0861-score-after-flipping-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1539-kth-missing-positive-number) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0119-pascals-triangle-ii) |
 | [0198-house-robber](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0746-min-cost-climbing-stairs) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 ## Binary Search
 |  |
