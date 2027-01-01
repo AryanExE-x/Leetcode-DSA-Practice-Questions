@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0189-rotate-array) |
+| [0198-house-robber](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0198-house-robber) |
 | [0260-single-number-iii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0260-single-number-iii) |
 | [0503-next-greater-element-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0682-baseball-game) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0085-maximal-rectangle](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0085-maximal-rectangle) |
 | [0119-pascals-triangle-ii](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0119-pascals-triangle-ii) |
+| [0198-house-robber](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/0509-fibonacci-number) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/AryanExE-x/Leetcode-DSA-Practice-Questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 ## Binary Search
